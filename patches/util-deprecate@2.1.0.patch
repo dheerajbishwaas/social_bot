@@ -1,0 +1,12 @@
+diff --git a/node_modules/util-deprecate/package.json b/node_modules/util-deprecate/package.json
+index 9c3c091..1c243c5 100644
+--- a/node_modules/util-deprecate/package.json
++++ b/node_modules/util-deprecate/package.json
+@@ -32,5 +32,5 @@
+   "browser": "browser.js",
+   "files": [
+     "browser.js"
+-  ]
++  ],
++  "main": "browser.js"
+ }

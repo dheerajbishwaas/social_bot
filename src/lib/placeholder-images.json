@@ -1,0 +1,40 @@
+{
+  "placeholderImages": [
+    {
+      "id": "user-avatar-1",
+      "description": "User avatar for the main user",
+      "imageUrl": "https://picsum.photos/seed/avatar1/100/100",
+      "imageHint": "person portrait"
+    },
+    {
+      "id": "video-preview-bg-1",
+      "description": "Abstract background for video previews",
+      "imageUrl": "https://picsum.photos/seed/vid-preview/1280/720",
+      "imageHint": "abstract technology"
+    },
+    {
+      "id": "trend-1",
+      "description": "Image for sustainable living trend",
+      "imageUrl": "https://picsum.photos/seed/201/600/400",
+      "imageHint": "nature plant"
+    },
+    {
+      "id": "trend-2",
+      "description": "Image for AI-generated art trend",
+      "imageUrl": "https://picsum.photos/seed/202/600/400",
+      "imageHint": "abstract art"
+    },
+    {
+      "id": "trend-3",
+      "description": "Image for retro gaming trend",
+      "imageUrl": "https://picsum.photos/seed/203/600/400",
+      "imageHint": "retro arcade"
+    },
+    {
+      "id": "trend-4",
+      "description": "Image for virtual concerts trend",
+      "imageUrl": "https://picsum.photos/seed/204/600/400",
+      "imageHint": "concert crowd"
+    }
+  ]
+}

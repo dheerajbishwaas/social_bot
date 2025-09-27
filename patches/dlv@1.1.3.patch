@@ -1,0 +1,20 @@
+diff --git a/node_modules/dlv/index.js b/node_modules/dlv/index.js
+index 45835b0..cf03833 100644
+--- a/node_modules/dlv/index.js
++++ b/node_modules/dlv/index.js
+@@ -1,3 +1,3 @@
+-export default function dlv(obj, key, def, p, undef) {
++module.exports = function (obj, key, def, p, undef) {
+ 	key = key.split ? key.split('.') : key;
+ 	for (p = 0; p < key.length; p++) {
+ 		obj = obj ? obj[key[p]] : undef;
+diff --git a/node_modules/dlv/index.mjs b/node_modules/dlv/index.mjs
+index 45835b0..cf03833 100644
+--- a/node_modules/dlv/index.mjs
++++ b/node_modules/dlv/index.mjs
+@@ -1,3 +1,3 @@
+-export default function dlv(obj, key, def, p, undef) {
++export default function (obj, key, def, p, undef) {
+ 	key = key.split ? key.split('.') : key;
+ 	for (p = 0; p < key.length; p++) {
+ 		obj = obj ? obj[key[p]] : undef;
